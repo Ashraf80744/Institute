@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SPRINT-IT</title>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: url("/static/background.png") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        .overlay {
+            background-color: rgba(12, 6, 6, 0.7);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 0;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+        .logo {
+            margin-top: 20px;
+        }
+        .logo img {
+           width: 180px;   /* adjust size */
+           border-radius: 10px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <img src="images/logo.png" alt="Institute Logo" width="180">
+        <h1>SPRIT IT TECHNOLOGIES</h1>
+        <p style="text-align:center;">📞 Contact: <a href="tel:+918333855545" style="color:lightgreen;">+91 8333 8555 45</a></p>
+        <h2>COURSES OFFERED</h2>
+        <ul>
+            {% for course in courses %}
+                <li>✅ {{ course }}</li>
+            {% endfor %}
+        </ul>
+        <h2>ANALYTICAL SKIILS</h2>
+        <UL>
+            {% for skill in skills %}
+                <li>✅ {{ skill }}</li>
+            {% endfor %}
+        </UL>
+        <h2>TESTING TOOLS</h2>
+        <UL>
+            {% for testing_tools in testing_tools %}
+                <li>✅ {{ testing_tools }}</li>
+            {% endfor %}
+        </UL>
+        <h2>FEATURES</h2>
+        <UL>
+            {% for features in features %}
+                <li>--> {{ features }}</li>
+            {% endfor %}
+        </UL>
+        <h3>Mode: Online & Offline</h3>
+        <p>📅 Demo on: 15-oct-2025 | 🕖 7:30 AM</p>
+        <p>🌐 <a href="https://www.sprintittechnologies.in" style="color:lightblue;">www.sprintittechnologies.in</a></p>
+        <p> Follow this on Instagram </p>
+        <p> <a href="https://www.instagram.com/sprintittechnologies?igsh=ZXJiMWs3N3UzdWJy" style="color:lightblue;">https://www.instagram.com/sprintittechnologies?igsh=ZXJiMWs3N3UzdWJy</a></p>
+        <p> Follow this on Whatsapp </p>
+        <p> <a href="https://whatsapp.com/channel/0029VbArbNl6xCSRbwGr5V0f" style="color:lightblue;">https://whatsapp.com/channel/0029VbArbNl6xCSRbwGr5V0f</a></p>
+        <p> Follow this on Facebook </p>
+        <p> <a href="https://www.facebook.com/share/1CStkWbs32/" style="color:lightblue;">https://www.facebook.com/share/1CStkWbs32/</a></p>
+    </div>
+    </div>
+</body>
+</html>
